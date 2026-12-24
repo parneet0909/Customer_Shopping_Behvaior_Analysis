@@ -19,7 +19,9 @@ Key Business Insights
 
 Files in This Repository
 • Customer_Shopping_Behaviour (2).ipynb – Python notebook for data cleaning and initial exploration.
+
 • customer_shopping_behaviour_analysis.sql – SQL queries written to analyze customer spending and trends.
+
 • Customer_analysis PowerBI.pbix – Interactive Power BI report file.
 • customer_shopping_behavior (1).csv – Cleaned dataset used across SQL and Power BI.
 • Project.pdf – Quick visual summary of the project and findings.
